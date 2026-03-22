@@ -9,12 +9,6 @@ https://www.binance.com/en/support/faq/how-to-generate-transaction-history-990af
 
 1. Top right bar: Orders > Assets History
 2. Top right button: Export Transaction Records, two files are neccessary
-
-I.
   - Data Type: Asset History - Transaction History
   - Time Range: Custom -- Timezone: UTC
   - Profile Format: CSV
-
-II.
-  - Trade History
-  - Excel
